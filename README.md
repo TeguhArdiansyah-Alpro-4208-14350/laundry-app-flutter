@@ -18,13 +18,13 @@ Aplikasi ini terintegrasi dengan **Supabase** sebagai backend untuk autentikasi 
 ## 🖼️ Screenshot Demo
 
 
-(Screenshot disimpan di folder `screenshots/`)
+(Screenshot disimpan di folder `screenshots`)
 
 ---
 
 ## 📦 Link APK / AAB (Testing)
 
-- APK: https://drive.google.com/your-apk-link  
+- APK: [https://drive.google.com/drive/folders/12CatubTSvYqAwYl6ImNTgSC4C-dLEK5K]  
 
 ---
 
