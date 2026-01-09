@@ -1,16 +1,81 @@
-# laundry_teguh
+# 🧺 Laundry Ku App
 
-A new Flutter project.
+Aplikasi **Laundry Ku** adalah aplikasi mobile berbasis **Flutter** yang digunakan untuk melakukan pemesanan layanan laundry secara online.
+Aplikasi ini terintegrasi dengan **Supabase** sebagai backend untuk autentikasi dan database.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Fitur Aplikasi
 
-A few resources to get you started if this is your first Flutter project:
+- 🔐 Login & Register pengguna
+- 🧺 Pemesanan layanan laundry
+- ⚖️ Input berat laundry (Kg)
+- 💰 Perhitungan total harga otomatis
+- 📜 Riwayat pesanan laundry
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🖼️ Screenshot Demo
+
+
+(Screenshot disimpan di folder `screenshots/`)
+
+---
+
+## 📦 Link APK / AAB (Testing)
+
+- APK: https://drive.google.com/your-apk-link  
+
+---
+
+## ▶️ Cara Menjalankan Aplikasi
+
+```bash
+git clone https://github.com/username/laundry-ku-app.git
+cd laundry-ku-app
+flutter pub get
+flutter run
+```
+
+---
+
+## 🗄️ Database Schema (Supabase)
+
+### Table: orders
+
+| Field | Type |
+|------|------|
+| id | uuid |
+| user_id | uuid |
+| layanan | text |
+| berat | numeric |
+| total | integer |
+| status | text |
+| created_at | timestamp |
+
+```sql
+create table orders (
+  id uuid default gen_random_uuid() primary key,
+  user_id uuid references auth.users(id),
+  layanan text,
+  berat numeric,
+  total integer,
+  status text default 'diproses',
+  created_at timestamp default now()
+);
+```
+
+---
+
+## 🛠️ Teknologi
+
+- Flutter
+- Dart
+- Supabase
+
+---
+
+## 👨‍💻 Developer
+
+Nama: Teguh Ardiansyah  
+Tahun: 2025
