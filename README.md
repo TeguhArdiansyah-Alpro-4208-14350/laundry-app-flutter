@@ -1,7 +1,12 @@
 # 🧺 Laundry Ku App
 
-Aplikasi **Laundry Ku** adalah aplikasi mobile berbasis **Flutter** yang digunakan untuk melakukan pemesanan layanan laundry secara online.
-Aplikasi ini terintegrasi dengan **Supabase** sebagai backend untuk autentikasi dan database.
+**Laundry Ku** adalah aplikasi mobile berbasis **Flutter** yang dirancang untuk membantu pengelolaan layanan laundry secara digital dan sederhana.  
+Aplikasi ini memungkinkan pengguna untuk melakukan pemesanan laundry, melihat total biaya secara otomatis, serta memantau riwayat pesanan mereka secara real-time.
+
+Aplikasi ini terintegrasi dengan **Supabase** sebagai backend, yang berfungsi untuk:
+- Autentikasi pengguna (Login & Register)
+- Penyimpanan data pesanan laundry
+- Manajemen data berbasis user (Row Level Security)
 
 ---
 
